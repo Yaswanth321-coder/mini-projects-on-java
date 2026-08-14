@@ -1,0 +1,36 @@
+import java.util.Scanner;
+public class curracycoverter {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		double indian;
+		double US$;
+		double currancy;
+		int choose;
+		
+		System.out.println("Welocome to the currany converter");
+		System.out.println("1. US$ dollars");
+		System.out.println("2. Indian₹ rupee");
+		System.out.print("Press 1 for Dollars \nPress 2 for Rupees: ");
+		
+		
+		choose = sc.nextInt();
+		if (choose == 1) {
+			System.out.print("Enter US$ dollars: ");
+			indian = sc.nextDouble();
+			currancy = indian * 95.8108;
+			System.out.printf("Converted indian rupees is: ₹%.2f", currancy);
+		}
+		else if (choose == 2) {
+			System.out.println("Enter Indian rupees: ");
+			US$ = sc.nextDouble();
+			currancy = US$ * 0.01044;
+			System.out.printf("Converted US$ dollars is: $%.2f", currancy);
+		}
+		else {
+			System.out.print("Invalid option");
+		}
+           sc.close();
+	}
+
+}
